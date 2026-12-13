@@ -14,12 +14,18 @@ Studying Computer Science, Statistics, and Pure Mathematics at the **University 
 <p align="left">
    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" height="40" alt="C" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+
 </p>
+
+
 
 ### 💻 Learning
 
 <p align="left">
      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="40" height="40" alt="Rust" />
+     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" />
 </p>
  
  
@@ -29,6 +35,7 @@ Studying Computer Science, Statistics, and Pure Mathematics at the **University 
 ### 🔭 Current Focus
 * Learning procedural generation and simulation control 
 * Exploring **Python** for workflow automation and tool creation.
+* Computer vision
 
  
 ### 📫 Connect
