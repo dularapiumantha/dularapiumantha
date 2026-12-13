@@ -7,8 +7,7 @@
 # Dulara Piumantha
 **Aspiring Pipeline & FX TD | CS & Math Student**
 
-Studying Computer Science, Statistics, and Pure Mathematics at the **University of Kelaniya**. I am focused on bridging backend programming with 3D computer graphics to build pipeline tools and visual simulations.Inspired to push the boundaries of VFX.
-
+Studying Computer Science, Statistics, and Pure Mathematics at the **University of Kelaniya** My main interests are computer vision, machine learning, and VFX.
 ### 🛠 Core
 
 
